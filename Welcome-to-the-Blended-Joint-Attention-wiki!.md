@@ -98,3 +98,20 @@ The following dependencies are required to run the scripts in the project. Insta
     `./configure
     make
     sudo checkinstall`
+
+* Numpy
+
+   * First clone the binary:
+
+    `git clone https://github.com/numpy/numpy
+     cd Numpy`
+
+   * To install NumPy run:
+
+`python setup.py install`
+
+   * To perform an in-place build that can be run from the source folder run:
+
+`python setup.py build_ext --inplace`
+
+The NumPy build system uses `distutils` and `numpy.distutils. setuptools` is only used when building via pip or with python `setupegg.py`. Using virtualenv should work as expected.
