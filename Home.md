@@ -1,0 +1,17 @@
+## Welcome to the Blended Joint Attention wiki!
+
+The Distributed Little Red Hen Lab is a global laboratory and consortium for research into multimodal communication. For more information, visit their [homepage](redhenlab.org). As a part of it, I was to build a platform to segregate different aspects of human behavior that would affect Blended Classical Joint Attention.
+
+### Contents
+
+* Idea
+* Algorithms
+* Overview
+* Dependencies and Makefiles
+* Detailed explanation of code
+
+### Idea
+
+Since studying human behavior is a very complex task, I followed the general divide and conquer approach. Moving from human behavior to eye movement, posture recognition, head pose etc. The idea was to create an automated process to extract these entries and then manually classify the scenes as different instances of [BCJA](http://www.redhenlab.org/home/the-cognitive-core-research-topics-in-red-hen/the-barnyard/blended-classic-joint-attention). Why is this automation necessary? Red-Hen Lab issues and records huge amounts of television data from different sources around the world everyday. Manual annotation of such data with such aspects is a very tough task, but was necessary for further research. Red-Hen Lab has two primary goals. Its main goal is theory. Its second goal is the development of new computational, statistical, and technical tools to assist research into multimodal communication. Combining these two to create a tool that would benefit both of these seemed like a pleasant idea. 
+
+### Algorithms
