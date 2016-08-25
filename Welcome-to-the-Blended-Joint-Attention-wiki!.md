@@ -47,7 +47,7 @@ An algorithm head pose to gaze direction and independent head pose estimation, v
 
 #### Posture Recognition
 
-Body posture recognition was worked upon using (flowing puppets)[http://files.is.tue.mpg.de/black/papers/ZuffiICCV2013.pdf] and Histogram of gradients.Arms and hands are relatively small and can be difficult to localize due to occlusion, motion blur, accidental alignment, ambiguities, poor contrast, etc.
+Body posture recognition was worked upon using (flowing puppets)http://files.is.tue.mpg.de/black/papers/ZuffiICCV2013.pdf] and Histogram of gradients.Arms and hands are relatively small and can be difficult to localize due to occlusion, motion blur, accidental alignment, ambiguities, poor contrast, etc.
 
 #### Window Size
 
@@ -108,10 +108,10 @@ The following dependencies are required to run the scripts in the project. Insta
 
    * To install NumPy run:
 
-`python setup.py install`
+    `python setup.py install`
 
    * To perform an in-place build that can be run from the source folder run:
 
-`python setup.py build_ext --inplace`
+    `python setup.py build_ext --inplace`
 
-The NumPy build system uses `distutils` and `numpy.distutils. setuptools` is only used when building via pip or with python `setupegg.py`. Using virtualenv should work as expected.
+     The NumPy build system uses `distutils` and `numpy.distutils. setuptools` is only used when building via pip or with python `setupegg.py`. Using virtualenv should work as expected.
