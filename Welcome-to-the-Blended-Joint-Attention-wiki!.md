@@ -8,7 +8,7 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 * [Algorithms](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#algorithms)
 * [Overview](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#overview)
 * [Dependencies](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#dependencies)
-* Explanation of code usage and integration
+* [Explanation of code usage and integration](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#explanation-of-code-usage-and-integration)
 
 ### Idea
 
@@ -160,3 +160,6 @@ Here is the sub-repository wise explanation of different codes that are accepted
   * @brief Script : Detect good features to track.
   * @param Image input.
   * @return Image output with features marked as red dots.
+  * @run by `python Context_good_features_video_pause.py`
+
+* `
