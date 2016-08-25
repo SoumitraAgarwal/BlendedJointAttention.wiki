@@ -61,3 +61,39 @@ This article is about how the code is placed in different repositories. Please r
 
 ### Dependencies
 
+The following dependencies are required to run the scripts in the project. Installation instructions follow:
+
+1. Python 2.7.x
+2. Numpy
+3. Bob
+4. Matplotlib
+5. OpenCV (One must check compatibility with python and OS)
+6. DLib
+7. pympi-ling
+8. PySceneDetect
+9. Read
+
+#### Installation instructions
+
+* Python 2.7.x
+
+First, install some dependencies:
+
+`sudo apt-get install build-essential checkinstall
+sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev`
+
+Then download using the following command:
+
+`cd ~/Downloads/
+wget http://python.org/ftp/python/2.7.5/Python-2.7.5.tgz`
+
+Extract and go to the dirctory:
+
+`tar -xvf Python-2.7.5.tgz
+cd Python-2.7.5`
+
+Now, install using the command :
+
+`./configure
+make
+sudo checkinstall`
