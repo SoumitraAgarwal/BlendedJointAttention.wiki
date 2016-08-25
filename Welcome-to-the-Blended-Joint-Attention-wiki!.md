@@ -1,10 +1,10 @@
-## Welcome to the Blended Joint Attention wiki!
+### Introduction
 
 The Distributed Little Red Hen Lab is a global laboratory and consortium for research into multimodal communication. For more information, visit their [homepage](redhenlab.org). As a part of it, I was to build a platform to segregate different aspects of human behavior that would affect Blended Classical Joint Attention.
 
 ### Contents
 
-* Idea
+* [Idea]{/Idea}
 * Algorithms
 * Overview
 * Dependencies and Makefiles
