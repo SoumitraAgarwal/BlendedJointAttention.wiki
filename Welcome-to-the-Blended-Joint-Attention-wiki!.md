@@ -160,6 +160,36 @@ Here is the sub-repository wise explanation of different codes that are accepted
   * @brief Script : Detect good features to track.
   * @param Image input.
   * @return Image output with features marked as red dots.
+  * @run by `python Context_good_features.py`
+
+* `Context_good_features_video_pause.py`
+
+  * @brief Script : Detect good features to track.
+  * @param Video input.
+  * @return Video output with features marked as red dots.
   * @run by `python Context_good_features_video_pause.py`
 
-* `
+* `lucas_kanade.py`
+
+  * @brief Script : Detect lucas-kanade features.
+  * @param Video input.
+  * @return Video output with features marked as multicolored dots.
+  * @run by `python lukas_kanade.py`
+
+* `Optical_flow.py`
+
+  * @brief Script : Detect optical flow in real time.
+  * @param Video input.
+  * @return Video output with features marked as surface plot.
+  * @run by `python Optical_flow.py`
+
+#### Emotion recognition
+
+* `webcam-emotions.py`
+   
+  * @brief Script : Classify different emotions/train to emotions.
+  * @param Video input, netFile, recording emotions.
+  * @return Video output with labelled emotions.
+  * @run by `python webcam-emotions.py --displayWebcam --seeFaces --netFile soumitra.p`
+    @run by `python webcam-emotions.py --displayWebcam --seeFaces --gather_training_data --recording_emotion sad`
+
