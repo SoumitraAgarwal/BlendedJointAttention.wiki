@@ -197,21 +197,21 @@ Here is the sub-repository wise explanation of different codes that are accepted
 * `Face_Detect(Frontal).py`
 
   * @brief Script : Detect frontal faces in real time.
-  * @param Video input.
+  * @param Video input/Haar cascade.
   * @return Video output with faces marked with squares.
   * @run by `python python Face_Detect\(Frontal\).py`
 
 * `Face_Detect(Profile).py`
 
   * @brief Script : Detect profile faces in real time.
-  * @param Video input.
+  * @param Video input/Haar cascade.
   * @return Video output with faces marked with squares.
   * @run by `python Face_Detect\(Profile\).py`
 
 * `Face_Detect_Template_Matching.py`
 
   * @brief Script : Detect frontal faces in real time accelerated with template matching.
-  * @param Video input.
+  * @param Video input/Haar cascade.
   * @return Video output with faces marked with squares, `frame_number`.
   * @run by `python Face_Detect_Template_Matching.py`
 
@@ -249,10 +249,27 @@ Here is the sub-repository wise explanation of different codes that are accepted
   * @param Video input.
   * @return Video output with gaze direction marked with blue lines and eye corners as red dots, eye vector.
   * @run by `python Gaze_direction_dlib.py`
-  
+
+#### Gesture recognition
+
+
+* `WorldFrequency.py`
+
+  * @brief Script : Calculate different words in a `.EAF` file (Parsing an ELAN file)
+  * @param Elan input (.eaf)
+  * @return List vector with different words according to their frequencies.
+  * @run by `python WorldFrequency.py`
+
 #### Head Pose
 
-#### Posture recognition
+* `Head_pose_webcam.py`
+
+  * @brief Script : Estimate head pose of a human face.
+  * @param Input video.
+  * @return Estimated head pose masked as blue with facial output.
+  * @run by `python Head_pose_webcam.py`
+
+#### Posture
 
 #### Scene continuity
 
