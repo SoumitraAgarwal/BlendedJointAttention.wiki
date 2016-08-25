@@ -7,8 +7,8 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 * [Idea](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#idea)
 * [Algorithms](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#algorithms)
 * Overview
-* Dependencies and Makefiles
-* Detailed explanation of code
+* Dependencies
+* Explanation of code usage and integration
 
 ### Idea
 
@@ -34,5 +34,23 @@ Gaze direction detection is one of the tougher problems of Computer Vision. The 
 Work was done using two major algorithms here. Firstly, good features to track was used to detect good features in vicinity of the presenter and how they change over time. Secondly the [Lucas-Kanade](http://robots.stanford.edu/cs223b04/algo_tracking.pdf) feature tracker was implemented.
 
 #### Scene continuity
-#### 
-#### 
+
+Simple computer vision technique to create a threshold of pixels which do not change for a certain amount on time is built and is put into the background. When the change crosses a certain threshold, scene change is reported. This algorithm is just a moderation of the state of the art background subtraction methods.
+
+#### Facial Landmark detection
+
+Detecting major facial landmarks, which is useful for Gaze direction and Emotion recognition. Pre-built python library `Dlib` was used to create a mat of human facial features, with a little tweaking, which works majorly on gradient boosting.
+
+#### Head pose
+
+An algorithm head pose to gaze direction and independent head pose estimation, via the features tracked in the Facial landmark repository. Only some of the primary features extracted were used.
+
+#### Posture Recognition
+
+Body posture recognition was worked upon using (flowing puppets)[http://files.is.tue.mpg.de/black/papers/ZuffiICCV2013.pdf] and Histogram of gradients.Arms and hands are relatively small and can be difficult to localize due to occlusion, motion blur, accidental alignment, ambiguities, poor contrast, etc.
+
+#### Window Size
+
+The size and number of different windows is the giveaway clue to predicting whether Blended Classical Joint Attention exists or not. Thus contour detection and shape matching techniques were used to predict the number of rectangular shapes.
+
+### Overview
