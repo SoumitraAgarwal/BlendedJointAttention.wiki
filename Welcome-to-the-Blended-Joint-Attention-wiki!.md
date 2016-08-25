@@ -4,7 +4,7 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 
 ### Contents
 
-* [Idea]{/Idea}
+* Idea
 * Algorithms
 * Overview
 * Dependencies and Makefiles
