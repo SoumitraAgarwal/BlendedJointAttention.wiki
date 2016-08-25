@@ -20,3 +20,7 @@ This article is a very brief explanation of the algorithms used. For detailed ex
 #### Face detection
 
 For profile and frontal face detection, [Viola-Jones Haar classifier](http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf) was used. To accelerate the detection rate, [template matching](https://tev-static.fbk.eu/TeV/Publications/VisMac2008.pdf) was then enforced.
+
+#### Emotion recognition
+
+Recognising different emotions (sad, happy, surprised, neutral etc.) using a CNN classifier. The classifier was built of 60 feature points that were extracted in a different process. To read more about convolutional neural nets. visit [here](http://ufldl.stanford.edu/tutorial/supervised/ConvolutionalNeuralNetwork/) 
