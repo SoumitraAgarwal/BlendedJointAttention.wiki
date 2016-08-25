@@ -47,7 +47,7 @@ An algorithm head pose to gaze direction and independent head pose estimation, v
 
 #### Posture Recognition
 
-Body posture recognition was worked upon using (flowing puppets)http://files.is.tue.mpg.de/black/papers/ZuffiICCV2013.pdf] and Histogram of gradients.Arms and hands are relatively small and can be difficult to localize due to occlusion, motion blur, accidental alignment, ambiguities, poor contrast, etc.
+Body posture recognition was worked upon using [flowing puppets](http://files.is.tue.mpg.de/black/papers/ZuffiICCV2013.pdf) and Histogram of gradients.Arms and hands are relatively small and can be difficult to localize due to occlusion, motion blur, accidental alignment, ambiguities, poor contrast, etc.
 
 #### Window Size
 
@@ -69,9 +69,6 @@ The following dependencies are required to run the scripts in the project. Insta
 4. Matplotlib
 5. OpenCV (One must check compatibility with python and OS)
 6. DLib
-7. pympi-ling
-8. PySceneDetect
-9. Read
 
 #### Installation instructions
 
@@ -115,3 +112,23 @@ The following dependencies are required to run the scripts in the project. Insta
     `python setup.py build_ext --inplace`
 
      The NumPy build system uses `distutils` and `numpy.distutils. setuptools` is only used when building via pip or with python `setupegg.py`. Using virtualenv should work as expected.
+
+* Bob
+
+Follow the instructions as stated on the [homepage](https://pypi.python.org/pypi/bob/2.0.5)
+
+* Matplotlib
+
+   * Linux : using your package manager¶
+     Debian / Ubuntu : `sudo apt-get install python-matplotlib.`
+     Fedora / Redhat : `sudo yum install python-matplotlib.`
+
+* OpenCV
+
+  *Open up a terminal and update the apt-get  package manager followed by upgrading any pre-installed packages:
+
+  `sudo apt-get update
+   sudo apt-get upgrade`
+
+  * `sudo apt-get install build-essential cmake git pkg-config`
+  The `pkg-config`  is likely already installed, but be sure to include it just in case. We’ll be using git  to pull down the OpenCV repositories from GitHub. The `cmake`  package is used to configure our build.
