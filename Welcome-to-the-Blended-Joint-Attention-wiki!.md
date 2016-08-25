@@ -6,9 +6,6 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 
 * [Idea](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#idea)
 * [Algorithms](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#algorithms)
-    * Face detection
-    * Context recognition
-
 * Overview
 * Dependencies and Makefiles
 * Detailed explanation of code
@@ -19,4 +16,7 @@ Since studying human behavior is a very complex task, I followed the general div
 
 ### Algorithms
 
-This article is a very brief explanation of the algorithms used. 
+This article is a very brief explanation of the algorithms used. For detailed explanation visit the [project report]().
+#### Face detection
+
+For profile and frontal face detection, [Viola-Jones Haar classifier](http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf) was used. To accelerate the detection rate, [template matching](https://tev-static.fbk.eu/TeV/Publications/VisMac2008.pdf) was then enforced.
