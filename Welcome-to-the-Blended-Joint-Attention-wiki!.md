@@ -6,8 +6,8 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 
 * [Idea](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#idea)
 * [Algorithms](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#algorithms)
-* Overview
-* Dependencies
+* [Overview](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#overview)
+* Dependencies(https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#dependencies)
 * Explanation of code usage and integration
 
 ### Idea
@@ -54,3 +54,10 @@ Body posture recognition was worked upon using (flowing puppets)[http://files.is
 The size and number of different windows is the giveaway clue to predicting whether Blended Classical Joint Attention exists or not. Thus contour detection and shape matching techniques were used to predict the number of rectangular shapes.
 
 ### Overview
+
+This article is about how the code is placed in different repositories. Please refer to `Readme.md` to get an idea about what each of the sub-repositories does. This is a `workshop` repository where all the proposed algorithms are placed and some algorithms are discarded as well. The code explanation would only talk about the algorithms that were finally used. Places where a diverse set of algorithms, the ones that were a little bad at results were placed in a folder `bin`. 
+
+`LFS` support is added in the repository so one must keep track of `.gitattributes`. Another repository where the algorithms to be put in production are placed is [here](https://github.com/RedHenLab/BlendedJointAttentionClean)
+
+### Dependencies
+
