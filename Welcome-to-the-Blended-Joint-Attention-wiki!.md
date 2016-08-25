@@ -23,4 +23,16 @@ For profile and frontal face detection, [Viola-Jones Haar classifier](http://www
 
 #### Emotion recognition
 
-Recognising different emotions (sad, happy, surprised, neutral etc.) using a CNN classifier. The classifier was built of 60 feature points that were extracted in a different process. To read more about convolutional neural nets. visit [here](http://ufldl.stanford.edu/tutorial/supervised/ConvolutionalNeuralNetwork/) 
+Recognizing different emotions (sad, happy, surprised, neutral etc.) using a CNN classifier. The classifier was built of 60 feature points that were extracted in a different process. To read more about convolutional neural nets. visit [here](http://ufldl.stanford.edu/tutorial/supervised/ConvolutionalNeuralNetwork/) 
+
+#### Gaze direction algorithm
+
+Gaze direction detection is one of the tougher problems of Computer Vision. The process included extracting area spread around the eye using a Haar classifier and then threshold the image. Then we were left with detecting the blob for the iris. Using Fabian Timm and Erhardt Barth accurate eye centre localisation paper, which calculates of products  gradients.
+
+#### Context recognition
+
+Work was done using two major algorithms here. Firstly, good features to track was used to detect good features in vicinity of the presenter and how they change over time. Secondly the [Lucas-Kanade](http://robots.stanford.edu/cs223b04/algo_tracking.pdf) feature tracker was implemented.
+
+#### Scene continuity
+#### 
+#### 
