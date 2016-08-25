@@ -132,3 +132,19 @@ Follow the instructions as stated on the [homepage](https://pypi.python.org/pypi
 
   * `sudo apt-get install build-essential cmake git pkg-config`
   The `pkg-config`  is likely already installed, but be sure to include it just in case. We’ll be using git  to pull down the OpenCV repositories from GitHub. The `cmake`  package is used to configure our build.
+
+  * The follow the steps [here](http://www.pyimagesearch.com/2015/06/22/install-opencv-3-0-and-python-2-7-on-ubuntu/)
+
+* DLib
+
+    * First clone the binary:
+
+    `git clone https://github.com/davisking/dlib
+     cd dlib`
+
+   * To install Dlib run:
+     
+    `python setup.py install`
+     or type
+    `python setup.py install --yes USE_AVX_INSTRUCTIONS`
+     if you have a CPU that supports AVX instructions, since this makes some things run faster. 
