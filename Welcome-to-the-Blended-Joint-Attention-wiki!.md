@@ -190,6 +190,48 @@ Here is the sub-repository wise explanation of different codes that are accepted
   * @brief Script : Classify different emotions/train to emotions.
   * @param Video input, netFile, recording emotions.
   * @return Video output with labelled emotions.
-  * @run by `python webcam-emotions.py --displayWebcam --seeFaces --netFile soumitra.p`
-    @run by `python webcam-emotions.py --displayWebcam --seeFaces --gather_training_data --recording_emotion sad`
+  * @run by `python webcam-emotions.py --displayWebcam --seeFaces --netFile soumitra.p` or to train `python webcam-emotions.py --displayWebcam --seeFaces --gather_training_data --recording_emotion sad`
 
+#### Face detection
+
+* `Face_Detect(Frontal).py`
+
+  * @brief Script : Detect frontal faces in real time.
+  * @param Video input.
+  * @return Video output with faces marked with squares.
+  * @run by `python python Face_Detect\(Frontal\).py`
+
+* `Face_Detect(Profile).py`
+
+  * @brief Script : Detect profile faces in real time.
+  * @param Video input.
+  * @return Video output with faces marked with squares.
+  * @run by `python Face_Detect\(Profile\).py`
+
+* `Face_Detect_Template_Matching.py`
+
+  * @brief Script : Detect frontal faces in real time accelerated with template matching.
+  * @param Video input.
+  * @return Video output with faces marked with squares, `frame_number`.
+  * @run by `python Face_Detect_Template_Matching.py`
+
+
+#### Facial features
+
+* `Facial_landmark.py`
+
+  * @brief Script : Detect 60 key facial feture points using `dlib`.
+  * @param Video input.
+  * @return Video output with features marked with red dots.
+  * @run by `python Facial_landmark.py`
+
+#### Gaze direction
+
+
+#### Head Pose
+
+#### Posture recognition
+
+#### Scene continuity
+
+#### Window size
