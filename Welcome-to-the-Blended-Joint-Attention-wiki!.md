@@ -148,3 +148,15 @@ Follow the instructions as stated on the [homepage](https://pypi.python.org/pypi
      or type
     `python setup.py install --yes USE_AVX_INSTRUCTIONS`
      if you have a CPU that supports AVX instructions, since this makes some things run faster. 
+
+### Explanation of code usage and integration
+
+Here is the sub-repository wise explanation of different codes that are accepted as the final methods for that objective. The explanations include process to run the code and what each code does.
+
+#### Context
+
+* `Context_good_features.py`
+
+  * @brief Script : Detect good features to track.
+  * @param Image input.
+  * @return Image output with features marked as red dots.
