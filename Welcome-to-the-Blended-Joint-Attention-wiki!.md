@@ -4,7 +4,7 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 
 ### Contents
 
-* Idea
+* [Idea](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#idea)
 * Algorithms
 * Overview
 * Dependencies and Makefiles
