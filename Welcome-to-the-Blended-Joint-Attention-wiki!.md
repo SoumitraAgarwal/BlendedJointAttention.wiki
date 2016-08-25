@@ -7,7 +7,7 @@ The Distributed Little Red Hen Lab is a global laboratory and consortium for res
 * [Idea](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#idea)
 * [Algorithms](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#algorithms)
 * [Overview](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#overview)
-* Dependencies(https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#dependencies)
+* [Dependencies](https://github.com/SoumitraAgarwal/BlendedJointAttention/wiki/Welcome-to-the-Blended-Joint-Attention-wiki!#dependencies)
 * Explanation of code usage and integration
 
 ### Idea
@@ -77,23 +77,24 @@ The following dependencies are required to run the scripts in the project. Insta
 
 * Python 2.7.x
 
-First, install some dependencies:
+   * First, install some dependencies:
 
-`sudo apt-get install build-essential checkinstall
-sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev libc6-dev libbz2-dev`
+   `sudo apt-get install build-essential checkinstall
+    sudo apt-get install libreadline-gplv2-dev libncursesw5-dev libssl-dev libsqlite3-dev tk-dev libgdbm-dev
+    libc6-dev libbz2-dev`
 
-Then download using the following command:
+   * Then download using the following command:
 
-`cd ~/Downloads/
-wget http://python.org/ftp/python/2.7.5/Python-2.7.5.tgz`
+   `cd ~/Downloads/
+   wget http://python.org/ftp/python/2.7.5/Python-2.7.5.tgz`
 
-Extract and go to the dirctory:
+   * Extract and go to the dirctory:
+    
+    `tar -xvf Python-2.7.5.tgz
+     cd Python-2.7.5`
 
-`tar -xvf Python-2.7.5.tgz
-cd Python-2.7.5`
-
-Now, install using the command :
-
-`./configure
-make
-sudo checkinstall`
+   * Now, install using the command:
+   
+    `./configure
+    make
+    sudo checkinstall`
