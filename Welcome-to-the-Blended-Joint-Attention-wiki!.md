@@ -227,7 +227,29 @@ Here is the sub-repository wise explanation of different codes that are accepted
 
 #### Gaze direction
 
+`bin`, `blob`, `Supporting scripts` contain scripts which were discarded or parts of which were used.
 
+* `Gaze_direction.py`
+
+  * @brief Script : Detect single eye gaze direction using monocular camera.
+  * @param Video input.
+  * @return Video output with gaze direction masked with blue lines.
+  * @run by `python Gaze_direction.py`
+
+* `Gaze_direction_cross.py`
+
+  * @brief Script : Detect gaze direction in video using cross-race.
+  * @param Video input.
+  * @return Video output with gaze direction masked with blue lines.
+  * @run by `python Gaze_direction_cross.py`
+
+* `Gaze_direction_dlib.py `
+
+  * @brief Script : Detect gaze direction in video using Fabian Timm and Erhardt Barth algorithm.
+  * @param Video input.
+  * @return Video output with gaze direction marked with blue lines and eye corners as red dots, eye vector.
+  * @run by `python Gaze_direction_dlib.py`
+  
 #### Head Pose
 
 #### Posture recognition
