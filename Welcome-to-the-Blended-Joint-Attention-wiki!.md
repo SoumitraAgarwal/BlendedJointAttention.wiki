@@ -271,6 +271,42 @@ Here is the sub-repository wise explanation of different codes that are accepted
 
 #### Posture
 
+
+* `HOG_body.py`
+
+  * @brief Script : Find body pose (example : Standing).
+  * @param Input video.
+  * @return Estimated body pose masked with green cuboids.
+  * @run by `python HOG_body.py`
+
+* `HOG_body_image.py`
+
+  * @brief Script : Find body pose (example : Standing).
+  * @param Input video.
+  * @return Estimated body pose masked with green cuboids.
+  * @run by `python HOG_body_image.py`
+
 #### Scene continuity
 
+* `Scene_Continuity_Foreground.py`
+
+  * @brief Script : Find a change in scene of a news report(can be used more generally).
+  * @param Input video.
+  * @return Timestamps of scene change (robust).
+  * @run by `python Scene_Continuity_Foreground.py`
+
 #### Window size
+
+* `Contours.py`
+
+  * @brief Script : Find contours in real-time videos.
+  * @param Input video.
+  * @return Contours in video marked as red.
+  * @run by `python Contour.py`
+
+* `shapedetection.py`
+
+  * @brief Script : Detect window-like shapes in real-time video.
+  * @param Input video.
+  * @return Contours in video marked as red, number of window like shapes.
+  * @run by `python shapedetection.py`
