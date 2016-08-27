@@ -16,7 +16,7 @@ Since studying human behavior is a very complex task, I followed the general div
 
 ### Algorithms
 
-This article is a very brief explanation of the algorithms used. For detailed explanation visit the [project report]().
+This article is a very brief explanation of the algorithms used. For detailed explanation visit the [project report](https://drive.google.com/open?id=0B6d2sIRFL4nZWkZuM0oybDktWjQ).
 #### Face detection
 
 For profile and frontal face detection, [Viola-Jones Haar classifier](http://www.vision.caltech.edu/html-files/EE148-2005-Spring/pprs/viola04ijcv.pdf) was used. To accelerate the detection rate, [template matching](https://tev-static.fbk.eu/TeV/Publications/VisMac2008.pdf) was then enforced.
